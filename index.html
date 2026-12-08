@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amar Jaya Mandiri - Hasil Pengerjaan Railing, Pagar & Pintu Stainless</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:#f4f4f5;color:#222}
+  header{background:#111827;color:#fff;padding:50px 20px;text-align:center}
+  header h1{font-size:32px;line-height:1.3}
+  header h1 span{color:#f59e0b}
+  header p{margin-top:12px;opacity:.85;line-height:1.6}
+  .cta{display:inline-block;margin-top:20px;background:#25D366;color:#fff;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:700}
+  .cta2{background:#f59e0b;margin-left:8px}
+  .container{max-width:1100px;margin:auto;padding:20px}
+  .filter{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px 0}
+  .filter button{border:1px solid #ddd;background:#fff;padding:10px 18px;border-radius:999px;cursor:pointer;font-weight:600}
+  .filter button.active{background:#111827;color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+  .card img{width:100%;height:340px;object-fit:cover;display:block;cursor:zoom-in;background:#e5e7eb}
+  .card-body{padding:16px}
+  .badge{display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;padding:5px 11px;border-radius:999px;font-weight:700;margin-bottom:8px}
+  .card h3{font-size:18px;margin-bottom:6px;line-height:1.4}
+  .card p{font-size:14px;color:#666;line-height:1.5}
+  .price{margin-top:10px;font-weight:800;color:#059669}
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:30px 0}
+  .service{background:#fff;padding:20px;border-radius:14px;text-align:center}
+  .service b{font-size:32px}
+  footer{background:#111827;color:#fff;text-align:center;padding:30px 20px;margin-top:40px;line-height:1.6}
+  .wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.3);z-index:99}
+  #popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:999;align-items:center;justify-content:center;flex-direction:column;padding:20px}
+  #popup img{max-width:95%;max-height:85vh;border-radius:12px;object-fit:contain}
+  #popup p{color:#fff;margin-top:12px}
+  @media(max-width:600px){header h1{font-size:26px}.card img{height:280px}.cta2{margin-left:0;margin-top:10px}}
+</style>
+</head>
+<body>
+<header>
+  <p>⭐ AMAR JAYA MANDIRI - BENGKEL LAS STAINLESS & BESI ⭐</p>
+  <h1>Hasil Pengerjaan <span>Railing, Pagar & Pintu Stainless</span><br>Model Mewah & Minimalis</h1>
+  <p>Ini Hasil Kerja Asli Kami • Bahan Stainless 304 Anti Karat • Pengerjaan Rapi • Garansi<br>Klik foto untuk melihat lebih jelas 👆</p>
+  <a class="cta" href="https://wa.me/62895410995212?text=Halo%20Amar%20Jaya%20Mandiri,%20saya%20mau%20pesan%20model%20seperti%20di%20galeri">💬 Pesan Model Ini - WA 0895-4109-95212</a>
+  <a class="cta cta2" href="#galeri">Lihat Hasil Pengerjaan ↓</a>
+</header>
+<div class="container">
+  <div class="services">
+    <div class="service"><b>🪜</b><h3>Railing Tangga</h3><p>Hasil railing tangga stainless + gold</p></div>
+    <div class="service"><b>🚪</b><h3>Pagar & Gerbang</h3><p>Hasil pagar stainless kombinasi kayu</p></div>
+    <div class="service"><b>🏠</b><h3>Railing Balkon</h3><p>Hasil railing balkon & teras</p></div>
+    <div class="service"><b>⚙️</b><h3>Pintu Laser</h3><p>Hasil pintu laser cutting custom</p></div>
+  </div>
+  <h2 id="galeri" style="text-align:center;font-size:26px">Galeri Hasil Pengerjaan Kami</h2>
+  <p style="text-align:center;color:#666;margin-top:6px">Semua foto di bawah ini adalah hasil kerja asli Amar Jaya Mandiri</p>
+  <div class="filter">
+    <button class="active" onclick="filterKategori('all',this)">Semua</button>
+    <button onclick="filterKategori('tangga',this)">Railing Tangga</button>
+    <button onclick="filterKategori('balkon',this)">Railing Balkon</button>
+    <button onclick="filterKategori('pagar',this)">Pagar / Gerbang</button>
+    <button onclick="filterKategori('pintu',this)">Pintu</button>
+  </div>
+  <div class="grid">
+    <div class="card" data-cat="pintu"><img src="foto1.jpg" alt="Hasil Pengerjaan Pintu Laser"><div class="card-body"><span class="badge">HASIL PENGERJAAN - PINTU</span><h3>Hasil Pengerjaan Pintu Laser Cutting</h3><p>Koleksi hasil pintu kami, banyak pilihan motif. Bisa pesan model yang sama.</p><div class="price">Harga Sesuai Ukuran - Tanya WA</div></div></div>
+    <div class="card" data-cat="pagar"><img src="foto2.jpg" alt="Hasil Pengerjaan Pagar Stainless"><div class="card-body"><span class="badge">HASIL PENGERJAAN - PAGAR</span><h3>Hasil Pengerjaan Pagar Stainless</h3><p>Pagar panel bawah tertutup, privasi terjaga, anti karat.</p><div class="price">Harga Sesuai Ukuran - Tanya WA</div></div></div>
+    <div class="card" data-cat="pagar"><img src="foto3.jpg" alt="Hasil Pengerjaan Pagar Sliding"><div class="card-body"><span class="badge">HASIL PENGERJAAN - PAGAR</span><h3>Hasil Pengerjaan Pagar Sliding Merah Putih</h3><p>Model gelombang, rumah minimalis modern.</p><div class="price">Harga Sesuai Ukuran - Tanya WA</div></div></div>
+    <div class="card" data-cat="pagar"><img src="foto4.jpg" alt="Hasil Pengerjaan Gerbang Kayu"><div class="card-body"><span class="badge">HASIL PENGERJAAN - GERBANG</span><h3>Hasil Pengerjaan Gerbang Stainless + Kayu</h3><p>Model lengkung + ornamen S, kombinasi papan kayu coklat.</p><div class="price">Harga Sesuai Ukuran - Tanya WA</div></div></div>
+    <div class="card" data-cat="pintu"><img src="foto5.jpg" alt="Hasil Pengerjaan Pintu Laser Bunga"><div class="card-body"><span class="badge">HASIL PENGERJAAN - PINTU</span><h3>Hasil Pengerjaan Pintu Laser Bunga</h3><p>Laser cutting motif bunga + papan kayu, kokoh dan mewah.</p><div class="price">Harga Sesuai Ukuran - Tanya WA</div></div></div>
+    <div class="card" data-cat="balkon"><img src="foto6.jpg" alt="Hasil Pengerjaan Railing Balkon"><div class="card-body"><span class="badge">HASIL PENGERJAAN - RAILING</span><h3>Hasil Pengerjaan Railing Balkon Wajik</h3><p>Bawah motif wajik, atas jari-jari stainless, rumah klasik.</p><div class="price">Mulai Rp 700rb / meter</div></div></div>
+    <div class="card" data-cat="pagar"><img src="foto7.jpg" alt="Hasil Pengerjaan Pagar Hitam Gold"><div class="card-body"><span class="badge">HASIL PENGERJAAN - PAGAR</span><h3>Hasil Pengerjaan Pagar Hitam + Gold</h3><p>Model terbaru, hitam doff + gold, elegan dan anti karat.</p><div class="price">Mulai Rp 600rb / meter</div></div></div>
+    <div class="card" data-cat="balkon"><img src="foto8.jpg" alt="Hasil Pengerjaan Railing Void"><div class="card-body"><span class="badge">HASIL PENGERJAAN - RAILING</span><h3>Hasil Pengerjaan Railing Void Minimalis</h3><p>Model polos stainless mirror, bersih dan elegan.</p><div class="price">Mulai Rp 650rb / meter</div></div></div>
+    <div class="card" data-cat="tangga"><img src="foto9.jpg" alt="Hasil Pengerjaan Railing Tangga"><div class="card-body"><span class="badge">HASIL PENGERJAAN - RAILING TANGGA</span><h3>Hasil Pengerjaan Railing Tangga Gold Mewah</h3><p>Stainless kombinasi gold, tiang ukir, rumah 2 lantai.</p><div class="price">Mulai Rp 850rb / meter</div></div></div>
+  </div>
+  <div style="background:#fff;padding:24px;border-radius:16px;margin-top:30px">
+    <h3>Kenapa Pilih Amar Jaya Mandiri?</h3>
+    <ul style="margin:12px 0 0 18px;line-height:1.8;color:#444">
+      <li>✅ 100% Foto Hasil Kerja Asli, Bukan Foto Google</li>
+      <li>✅ Bahan Stainless Asli 304, Bukan Besi Chrome</li>
+      <li>✅ Las Rapi, Di-poles Mirror / Doff</li>
+      <li>✅ Survey & Pengukuran GRATIS (Area Kasemen - Serang)</li>
+      <li>✅ Bisa Pesan Model Yang Sama Seperti Di Galeri</li>
+    </ul>
+  </div>
+</div>
+<footer>
+  <h3>Amar Jaya Mandiri - Bengkel Las Stainless | Kasemen, Serang, Banten</h3>
+  <p style="margin-top:8px;opacity:.8">Melayani: Serang, Cilegon, Tangerang, Pandeglang & Sekitarnya</p>
+  <p style="margin-top:8px">WA: 0895-4109-95212</p>
+  <p style="margin-top:12px">© 2026 Amar Jaya Mandiri. All Rights Reserved.</p>
+</footer>
+<a class="wa-float" href="https://wa.me/62895410995212">💬 Tanya Harga</a>
+<div id="popup" onclick="this.style.display='none'"><img id="popupImg" src=""><p>Klik dimana saja untuk tutup ✕</p></div>
+<script>
+function filterKategori(cat,btn){
+  document.querySelectorAll('.filter button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.card').forEach(c=>{
+    if(cat==='all' || c.dataset.cat===cat){c.style.display='block'}else{c.style.display='none'}
+  });
+}
+document.querySelectorAll('.card img').forEach(img=>{
+  img.addEventListener('click',()=>{
+    document.getElementById('popupImg').src = img.src;
+    document.getElementById('popup').style.display='flex';
+  });
+});
+</script>
+</body>
+</html>
